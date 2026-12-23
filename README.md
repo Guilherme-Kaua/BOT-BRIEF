@@ -2,6 +2,16 @@
 
 Aplicação desktop em Python para organizar arquivos no Windows. O programa varre pastas, classifica arquivos por regras, encontra duplicados e guarda o histórico das ações para poder desfazer.
 
+## Screenshots
+
+<img src="docs/screenshots/bot-brief-dashboard.jpg" alt="Dashboard do BOT-BRIEF com fila de organização, regras visuais e histórico" width="900">
+
+*Dashboard com fila de organização, regras visuais e histórico de ações.*
+
+![Antes e depois da organização de uma pasta de exemplo pelo BOT-BRIEF](docs/screenshots/bot-brief-antes-depois.jpg)
+
+*Antes e depois: classificação reversível em pasta de exemplo.*
+
 ## O que o projeto faz
 
 - Varredura de pastas e classificação de arquivos por regras configuráveis
