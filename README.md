@@ -1,5 +1,8 @@
 # BOT-BRIEF (Vida Organizer)
 
+[![Tests](https://github.com/Guilherme-Kaua/BOT-BRIEF/actions/workflows/tests.yml/badge.svg)](https://github.com/Guilherme-Kaua/BOT-BRIEF/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Aplicação desktop em Python para organizar arquivos no Windows. O programa varre pastas, classifica arquivos por regras, encontra duplicados e guarda o histórico das ações para poder desfazer.
 
 ## Screenshots
@@ -31,6 +34,16 @@ Aplicação desktop em Python para organizar arquivos no Windows. O programa var
 - PySide6 e CustomTkinter na interface desktop
 - Pytest nos testes (38 testes)
 
+## Principais grupos de rotas da API
+
+| Grupo | Rotas principais |
+| :--- | :--- |
+| **Organização & Fila** | `GET /api/scan`, `POST /api/execute`, `POST /api/undo`, `PATCH /api/queue/{item_id}`, `POST /api/move-to-folder` |
+| **Regras & Aprendizado** | `GET /api/rules`, `POST /api/rules`, `DELETE /api/rules/{rule_id}`, `GET /api/learning/suggestions`, `POST /api/learning/accept`, `POST /api/learning/dismiss` |
+| **Duplicados, Busca & Tags** | `GET /api/duplicates`, `POST /api/duplicates/archive`, `GET /api/search`, `GET/POST/DELETE /api/tags`, `GET /api/file-memory` |
+| **Workspaces, Cofre & Relatórios** | `GET/POST /api/workspaces`, `POST /api/workspaces/activate`, `POST /api/vault/export`, `POST /api/vault/import`, `GET /api/report`, `GET /api/history`, `GET /api/storage` |
+| **Integração Windows** | `GET /api/explorer/status`, `POST /api/explorer/install`, `POST /api/explorer/uninstall`, `GET /api/apps`, `POST /api/toggle-watch`, `POST /api/open-folder`, `POST /api/inbox-zero/state` |
+
 ## Estrutura
 
 ```
@@ -60,3 +73,7 @@ O painel abre no navegador, na porta 18420. Para rodar sem o ícone na bandeja, 
 ```bash
 pytest
 ```
+
+## Licença
+
+Distribuído sob a licença MIT. Veja [LICENSE](LICENSE) para mais detalhes.
