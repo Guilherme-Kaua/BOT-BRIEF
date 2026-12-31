@@ -65,7 +65,7 @@ flowchart LR
 <p align="center"><em>Dashboard com fila de organização, regras configuráveis e histórico de ações reversíveis.</em></p>
 
 <p align="center">
-  <img src="docs/screenshots/bot-brief-antes-de-pois.jpg" alt="Antes e depois da organização reversível de uma pasta pelo BOT-BRIEF" width="880" />
+  <img src="docs/screenshots/bot-brief-antes-depois.jpg" alt="Antes e depois da organização reversível de uma pasta pelo BOT-BRIEF" width="880" />
 </p>
 
 <p align="center"><em>Antes e depois: classificação automática e reversível aplicada em pasta de exemplo.</em></p>
